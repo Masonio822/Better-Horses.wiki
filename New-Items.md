@@ -1,3 +1,13 @@
+# Horseshoes
+TODO: add horseshoe picture here
+## Usage
+
+Horseshoes are a new piece of horse equipment that gives the horse damage reduction and an increased jump height while equipped. It comes in three tiers: iron, diamond, and netherite. Horseshoes fit in the slot inside the horse's inventory (accessed using your open inventory key while riding a tamed horse) in the slot with a horseshoe outline as seen below:
+TODO: add horseshoe slot picture
+
+
+<br>
+<br>
 # Sugar Cubes
 TODO: add sugar cube picture here
 ## Usage
@@ -9,7 +19,7 @@ Sugar cubes are an item that can be consumed by the player and the horse to gain
 Sugar cubes can be crafted with 9 pieces of sugar filling all spaces in the crafting grid as shown below:
 <br>
 ## Details
-
- - The speed buff is a flat 10% buff
- - The jump buff is a flat 1 block increase
- - Effects are applied in the same way as jump and speed potions
+| **Horseshoe Stats** | Iron    | Diamond | Netherite |
+|---------------------|---------|---------|-----------|
+| Damage Reduction    | 10%     | 15%     | 20%       |
+| Jump Boost          | 1 Block | 1 Block | 2 Blocks  |
