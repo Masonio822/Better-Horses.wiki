@@ -43,12 +43,14 @@ TODO: add horse flute picture here
 The horse flute is an item that can be found in various chest around the world and can be used to bind a horse to it. Once bound, right clicking the flute will summon the horse to you. The horse can be unbound by crafting itself in the crafting table as shown below:
 
 <br>
+
 ## Obtaining
 
 The horse flute can be found in any villager chests such as:
  - Blacksmith
  - 
 <br>
+
 ## Details
 
  - The speed buff is a flat 10%
