@@ -5,4 +5,5 @@ Horse armor can now be enchanted with chestplate enchantments such as protection
 
 ## Dev Note
 **Why:** Horse armor is enchantable to make horses more durable and maybe viable for PvP purposes.
+
 **Implementation:** Horse armor is enchantable by adding the horse armor tag defined by the mod to the chest armor enchantable item tag. The glint on the horse is created by mixing the `HorseArmorFeatureRenderer` class's render method.
